@@ -1,0 +1,21 @@
+{
+  "run_id": "smooth_l1_s14",
+  "loss_fn": "smooth_l1",
+  "seed": 14,
+  "stream": "raw",
+  "head_type": "regression",
+  "bin_step": 3,
+  "num_classes": 24,
+  "focal_gamma": 1.0,
+  "epochs": 25,
+  "batch_size_patients": 8,
+  "backbone_lr": 5e-05,
+  "head_lr": 0.0001,
+  "weight_decay": 0.05,
+  "unfreeze_from_block": 12,
+  "age_mean": 56.650220264317184,
+  "age_std": 11.049992024432864,
+  "min_age": 18,
+  "max_age": 90,
+  "device": "mps"
+}

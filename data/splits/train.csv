@@ -1,0 +1,1136 @@
+ID,Patient Age,Patient Sex,Left-Fundus,Right-Fundus,Left-Diagnostic Keywords,Right-Diagnostic Keywords,N,D,G,C,A,H,M,O,age_bracket,sample_weight
+3082,64.0,Male,3082_left.jpg,3082_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3131,37.0,Male,3131_left.jpg,3131_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2481,55.0,Male,2481_left.jpg,2481_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3108,62.0,Female,3108_left.jpg,3108_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2765,65.0,Male,2765_left.jpg,2765_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2665,63.0,Male,2665_left.jpg,2665_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2748,55.0,Female,2748_left.jpg,2748_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2385,74.0,Female,2385_left.jpg,2385_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+191,51.0,Female,191_left.jpg,191_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2496,52.0,Female,2496_left.jpg,2496_right.jpg,lens dust，normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3677,55.0,Male,3677_left.jpg,3677_right.jpg,"normal fundus,lens dust","normal fundus,lens dust",1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2646,50.0,Female,2646_left.jpg,2646_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3357,69.0,Male,3357_left.jpg,3357_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2703,70.0,Male,2703_left.jpg,2703_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2528,37.0,Male,2528_left.jpg,2528_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3017,60.0,Male,3017_left.jpg,3017_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3226,63.0,Male,3226_left.jpg,3226_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3824,65.0,Male,3824_left.jpg,3824_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2431,51.0,Female,2431_left.jpg,2431_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3016,46.0,Female,3016_left.jpg,3016_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3854,60.0,Male,3854_left.jpg,3854_right.jpg,"normal fundus,lens dust",normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3048,61.0,Male,3048_left.jpg,3048_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3567,48.0,Male,3567_left.jpg,3567_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3094,47.0,Male,3094_left.jpg,3094_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2531,44.0,Male,2531_left.jpg,2531_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2666,61.0,Male,2666_left.jpg,2666_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2330,32.0,Female,2330_left.jpg,2330_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3377,72.0,Male,3377_left.jpg,3377_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3076,59.0,Female,3076_left.jpg,3076_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3874,71.0,Female,3874_left.jpg,3874_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3779,57.0,Male,3779_left.jpg,3779_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2920,74.0,Female,2920_left.jpg,2920_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3900,64.0,Female,3900_left.jpg,3900_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3902,47.0,Male,3902_left.jpg,3902_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3904,67.0,Male,3904_left.jpg,3904_right.jpg,lens dust,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2713,57.0,Male,2713_left.jpg,2713_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3761,55.0,Male,3761_left.jpg,3761_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3258,64.0,Female,3258_left.jpg,3258_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2470,46.0,Female,2470_left.jpg,2470_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2430,45.0,Female,2430_left.jpg,2430_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3722,73.0,Male,3722_left.jpg,3722_right.jpg,normal fundus,"lens dust,normal fundus",1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2864,65.0,Male,2864_left.jpg,2864_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2422,63.0,Female,2422_left.jpg,2422_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3485,70.0,Male,3485_left.jpg,3485_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3006,55.0,Male,3006_left.jpg,3006_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3748,69.0,Female,3748_left.jpg,3748_right.jpg,"lens dust,normal fundus",normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2585,56.0,Male,2585_left.jpg,2585_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3052,71.0,Female,3052_left.jpg,3052_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2663,61.0,Male,2663_left.jpg,2663_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3844,67.0,Female,3844_left.jpg,3844_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3802,56.0,Male,3802_left.jpg,3802_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3471,59.0,Male,3471_left.jpg,3471_right.jpg,normal fundus,"lens dust,normal fundus",1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3603,41.0,Male,3603_left.jpg,3603_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3883,53.0,Male,3883_left.jpg,3883_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2362,56.0,Male,2362_left.jpg,2362_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2705,42.0,Female,2705_left.jpg,2705_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3059,61.0,Male,3059_left.jpg,3059_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3601,48.0,Female,3601_left.jpg,3601_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3640,40.0,Male,3640_left.jpg,3640_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3732,47.0,Male,3732_left.jpg,3732_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2907,58.0,Male,2907_left.jpg,2907_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3188,60.0,Female,3188_left.jpg,3188_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3787,67.0,Male,3787_left.jpg,3787_right.jpg,"lens dust,normal fundus","lens dust,normal fundus",1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2863,64.0,Female,2863_left.jpg,2863_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3747,61.0,Male,3747_left.jpg,3747_right.jpg,lens dust,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3330,49.0,Male,3330_left.jpg,3330_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3349,41.0,Male,3349_left.jpg,3349_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2971,39.0,Male,2971_left.jpg,2971_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2683,57.0,Male,2683_left.jpg,2683_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3860,53.0,Male,3860_left.jpg,3860_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3019,57.0,Male,3019_left.jpg,3019_right.jpg,normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3348,33.0,Male,3348_left.jpg,3348_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3419,64.0,Male,3419_left.jpg,3419_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2333,30.0,Female,2333_left.jpg,2333_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2847,57.0,Male,2847_left.jpg,2847_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3225,67.0,Male,3225_left.jpg,3225_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2454,65.0,Female,2454_left.jpg,2454_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2549,46.0,Male,2549_left.jpg,2549_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3693,55.0,Male,3693_left.jpg,3693_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3721,63.0,Male,3721_left.jpg,3721_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2546,37.0,Male,2546_left.jpg,2546_right.jpg,normal fundus，lens dust,lens dust，normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3222,60.0,Male,3222_left.jpg,3222_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2761,53.0,Female,2761_left.jpg,2761_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2336,44.0,Female,2336_left.jpg,2336_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3500,48.0,Male,3500_left.jpg,3500_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3351,55.0,Female,3351_left.jpg,3351_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3890,67.0,Female,3890_left.jpg,3890_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3338,54.0,Male,3338_left.jpg,3338_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3182,53.0,Female,3182_left.jpg,3182_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3710,67.0,Male,3710_left.jpg,3710_right.jpg,"lens dust,normal fundus",normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2626,55.0,Female,2626_left.jpg,2626_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3038,66.0,Male,3038_left.jpg,3038_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3280,47.0,Male,3280_left.jpg,3280_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2498,59.0,Female,2498_left.jpg,2498_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3513,65.0,Male,3513_left.jpg,3513_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2574,54.0,Female,2574_left.jpg,2574_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3196,56.0,Male,3196_left.jpg,3196_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3690,60.0,Female,3690_left.jpg,3690_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2746,62.0,Male,2746_left.jpg,2746_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3141,47.0,Male,3141_left.jpg,3141_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2758,57.0,Male,2758_left.jpg,2758_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3295,54.0,Male,3295_left.jpg,3295_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3105,60.0,Female,3105_left.jpg,3105_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2461,66.0,Male,2461_left.jpg,2461_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3416,65.0,Male,3416_left.jpg,3416_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3580,30.0,Male,3580_left.jpg,3580_right.jpg,"lens dust,normal fundus","lens dust,normal fundus",1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2428,76.0,Male,2428_left.jpg,2428_right.jpg,normal fundus，lens dust,lens dust，normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3292,57.0,Female,3292_left.jpg,3292_right.jpg,normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3808,66.0,Female,3808_left.jpg,3808_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3809,48.0,Female,3809_left.jpg,3809_right.jpg,"lens dust,normal fundus","lens dust,normal fundus",1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2739,46.0,Male,2739_left.jpg,2739_right.jpg,lens dust，normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2598,67.0,Male,2598_left.jpg,2598_right.jpg,normal fundus，lens dust,normal fundus，lens dust,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3848,62.0,Male,3848_left.jpg,3848_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3803,55.0,Male,3803_left.jpg,3803_right.jpg,lens dust,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3410,72.0,Male,3410_left.jpg,3410_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3311,49.0,Male,3311_left.jpg,3311_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3814,67.0,Male,3814_left.jpg,3814_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2706,56.0,Male,2706_left.jpg,2706_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3782,50.0,Male,3782_left.jpg,3782_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3708,49.0,Male,3708_left.jpg,3708_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3365,60.0,Male,3365_left.jpg,3365_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2634,87.0,Female,2634_left.jpg,2634_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2744,40.0,Male,2744_left.jpg,2744_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2379,66.0,Male,2379_left.jpg,2379_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3888,60.0,Female,3888_left.jpg,3888_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3473,66.0,Male,3473_left.jpg,3473_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3398,48.0,Female,3398_left.jpg,3398_right.jpg,normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3661,62.0,Female,3661_left.jpg,3661_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3192,58.0,Male,3192_left.jpg,3192_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2521,78.0,Female,2521_left.jpg,2521_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2625,51.0,Male,2625_left.jpg,2625_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3303,29.0,Female,3303_left.jpg,3303_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3794,39.0,Female,3794_left.jpg,3794_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3516,37.0,Male,3516_left.jpg,3516_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3864,42.0,Female,3864_left.jpg,3864_right.jpg,normal fundus,"lens dust,normal fundus",1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2925,65.0,Male,2925_left.jpg,2925_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3119,67.0,Female,3119_left.jpg,3119_right.jpg,normal fundus，lens dust,lens dust，normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3817,54.0,Female,3817_left.jpg,3817_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3022,55.0,Male,3022_left.jpg,3022_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3028,51.0,Male,3028_left.jpg,3028_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3197,45.0,Male,3197_left.jpg,3197_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3527,72.0,Female,3527_left.jpg,3527_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3286,56.0,Male,3286_left.jpg,3286_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3912,55.0,Female,3912_left.jpg,3912_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3835,47.0,Male,3835_left.jpg,3835_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3637,55.0,Female,3637_left.jpg,3637_right.jpg,normal fundus,"lens dust,normal fundus",1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3706,46.0,Male,3706_left.jpg,3706_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3151,67.0,Female,3151_left.jpg,3151_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3435,52.0,Female,3435_left.jpg,3435_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2987,66.0,Male,2987_left.jpg,2987_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3163,45.0,Male,3163_left.jpg,3163_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2522,60.0,Male,2522_left.jpg,2522_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2368,57.0,Male,2368_left.jpg,2368_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2782,64.0,Female,2782_left.jpg,2782_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3021,64.0,Male,3021_left.jpg,3021_right.jpg,normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3872,52.0,Female,3872_left.jpg,3872_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3169,63.0,Male,3169_left.jpg,3169_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3921,72.0,Male,3921_left.jpg,3921_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2896,62.0,Female,2896_left.jpg,2896_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2369,55.0,Male,2369_left.jpg,2369_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2511,53.0,Male,2511_left.jpg,2511_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3287,56.0,Male,3287_left.jpg,3287_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3657,42.0,Male,3657_left.jpg,3657_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2349,45.0,Male,2349_left.jpg,2349_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3178,61.0,Female,3178_left.jpg,3178_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2433,33.0,Female,2433_left.jpg,2433_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3050,52.0,Male,3050_left.jpg,3050_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3282,54.0,Female,3282_left.jpg,3282_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3517,50.0,Female,3517_left.jpg,3517_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2582,45.0,Male,2582_left.jpg,2582_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3110,52.0,Male,3110_left.jpg,3110_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3757,38.0,Male,3757_left.jpg,3757_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3217,47.0,Male,3217_left.jpg,3217_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3882,65.0,Female,3882_left.jpg,3882_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2702,53.0,Female,2702_left.jpg,2702_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3822,60.0,Male,3822_left.jpg,3822_right.jpg,"normal fundus,lens dust",normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3168,53.0,Male,3168_left.jpg,3168_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3743,63.0,Female,3743_left.jpg,3743_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3172,68.0,Female,3172_left.jpg,3172_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2609,66.0,Male,2609_left.jpg,2609_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3564,56.0,Male,3564_left.jpg,3564_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3046,63.0,Female,3046_left.jpg,3046_right.jpg,lens dust，normal fundus,normal fundus，lens dust,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3734,48.0,Female,3734_left.jpg,3734_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3384,67.0,Male,3384_left.jpg,3384_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3581,43.0,Male,3581_left.jpg,3581_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3836,59.0,Male,3836_left.jpg,3836_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3611,73.0,Female,3611_left.jpg,3611_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2478,56.0,Female,2478_left.jpg,2478_right.jpg,normal fundus，lens dust,lens dust，normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2506,66.0,Female,2506_left.jpg,2506_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2644,41.0,Male,2644_left.jpg,2644_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2784,74.0,Female,2784_left.jpg,2784_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3622,56.0,Male,3622_left.jpg,3622_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2423,32.0,Female,2423_left.jpg,2423_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3036,58.0,Female,3036_left.jpg,3036_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2639,65.0,Female,2639_left.jpg,2639_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2460,66.0,Female,2460_left.jpg,2460_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3646,60.0,Male,3646_left.jpg,3646_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3605,44.0,Male,3605_left.jpg,3605_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3136,45.0,Male,3136_left.jpg,3136_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3551,67.0,Female,3551_left.jpg,3551_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2976,54.0,Female,2976_left.jpg,2976_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3569,38.0,Male,3569_left.jpg,3569_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2940,35.0,Female,2940_left.jpg,2940_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3784,65.0,Male,3784_left.jpg,3784_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2889,61.0,Female,2889_left.jpg,2889_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3927,75.0,Female,3927_left.jpg,3927_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2869,47.0,Male,2869_left.jpg,2869_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3054,65.0,Male,3054_left.jpg,3054_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3919,49.0,Female,3919_left.jpg,3919_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2415,66.0,Female,2415_left.jpg,2415_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3030,66.0,Male,3030_left.jpg,3030_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3547,51.0,Female,3547_left.jpg,3547_right.jpg,lens dust,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2832,63.0,Male,2832_left.jpg,2832_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3029,43.0,Female,3029_left.jpg,3029_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2822,64.0,Female,2822_left.jpg,2822_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3589,62.0,Male,3589_left.jpg,3589_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3760,80.0,Male,3760_left.jpg,3760_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2438,56.0,Female,2438_left.jpg,2438_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2453,75.0,Female,2453_left.jpg,2453_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2544,57.0,Male,2544_left.jpg,2544_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3561,59.0,Female,3561_left.jpg,3561_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2700,42.0,Female,2700_left.jpg,2700_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3133,56.0,Male,3133_left.jpg,3133_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2945,65.0,Male,2945_left.jpg,2945_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3891,57.0,Female,3891_left.jpg,3891_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2928,63.0,Male,2928_left.jpg,2928_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3544,55.0,Male,3544_left.jpg,3544_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3345,65.0,Female,3345_left.jpg,3345_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2736,70.0,Male,2736_left.jpg,2736_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2712,60.0,Male,2712_left.jpg,2712_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3556,56.0,Male,3556_left.jpg,3556_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2914,44.0,Female,2914_left.jpg,2914_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2536,51.0,Female,2536_left.jpg,2536_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3873,35.0,Male,3873_left.jpg,3873_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2802,65.0,Male,2802_left.jpg,2802_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3025,58.0,Female,3025_left.jpg,3025_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2584,62.0,Female,2584_left.jpg,2584_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3023,64.0,Female,3023_left.jpg,3023_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2497,45.0,Male,2497_left.jpg,2497_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2878,56.0,Female,2878_left.jpg,2878_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3718,56.0,Male,3718_left.jpg,3718_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3531,65.0,Male,3531_left.jpg,3531_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3107,44.0,Male,3107_left.jpg,3107_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3375,54.0,Male,3375_left.jpg,3375_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3788,62.0,Female,3788_left.jpg,3788_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2759,36.0,Female,2759_left.jpg,2759_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2891,65.0,Male,2891_left.jpg,2891_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3097,58.0,Male,3097_left.jpg,3097_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3539,68.0,Male,3539_left.jpg,3539_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2382,47.0,Female,2382_left.jpg,2382_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2329,53.0,Female,2329_left.jpg,2329_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3392,56.0,Male,3392_left.jpg,3392_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3310,56.0,Male,3310_left.jpg,3310_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3175,70.0,Female,3175_left.jpg,3175_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3811,56.0,Male,3811_left.jpg,3811_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3592,45.0,Male,3592_left.jpg,3592_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3923,44.0,Female,3923_left.jpg,3923_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3629,58.0,Male,3629_left.jpg,3629_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2607,69.0,Male,2607_left.jpg,2607_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3798,67.0,Female,3798_left.jpg,3798_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2384,65.0,Female,2384_left.jpg,2384_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3535,55.0,Female,3535_left.jpg,3535_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2378,80.0,Female,2378_left.jpg,2378_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2793,70.0,Male,2793_left.jpg,2793_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2786,61.0,Male,2786_left.jpg,2786_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3427,55.0,Female,3427_left.jpg,3427_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2675,49.0,Male,2675_left.jpg,2675_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2571,70.0,Female,2571_left.jpg,2571_right.jpg,lens dust，normal fundus,normal fundus，lens dust,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3582,58.0,Male,3582_left.jpg,3582_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3198,56.0,Male,3198_left.jpg,3198_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3187,43.0,Female,3187_left.jpg,3187_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3344,55.0,Male,3344_left.jpg,3344_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+4149,55.0,Male,4149_left.jpg,4149_right.jpg,low image quality,low image quality,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2996,32.0,Female,2996_left.jpg,2996_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3522,50.0,Male,3522_left.jpg,3522_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2629,34.0,Male,2629_left.jpg,2629_right.jpg,lens dust，normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2479,40.0,Female,2479_left.jpg,2479_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2975,71.0,Female,2975_left.jpg,2975_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3315,57.0,Male,3315_left.jpg,3315_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3298,65.0,Male,3298_left.jpg,3298_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3329,44.0,Male,3329_left.jpg,3329_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3493,35.0,Male,3493_left.jpg,3493_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3777,37.0,Male,3777_left.jpg,3777_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3194,47.0,Male,3194_left.jpg,3194_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3610,49.0,Male,3610_left.jpg,3610_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2890,53.0,Female,2890_left.jpg,2890_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3404,63.0,Female,3404_left.jpg,3404_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+1034,56.0,Male,1034_left.jpg,1034_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3521,72.0,Female,3521_left.jpg,3521_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2924,57.0,Male,2924_left.jpg,2924_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3368,55.0,Female,3368_left.jpg,3368_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2908,55.0,Female,2908_left.jpg,2908_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2742,53.0,Female,2742_left.jpg,2742_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3619,65.0,Male,3619_left.jpg,3619_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3320,49.0,Male,3320_left.jpg,3320_right.jpg,lens dust，normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2747,40.0,Male,2747_left.jpg,2747_right.jpg,normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2960,40.0,Male,2960_left.jpg,2960_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3055,57.0,Male,3055_left.jpg,3055_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2690,34.0,Female,2690_left.jpg,2690_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2597,61.0,Male,2597_left.jpg,2597_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3015,35.0,Male,3015_left.jpg,3015_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3515,69.0,Male,3515_left.jpg,3515_right.jpg,normal fundus,"normal fundus,lens dust",1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2965,59.0,Male,2965_left.jpg,2965_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3914,43.0,Male,3914_left.jpg,3914_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3546,60.0,Male,3546_left.jpg,3546_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3296,61.0,Male,3296_left.jpg,3296_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3161,64.0,Male,3161_left.jpg,3161_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3917,45.0,Female,3917_left.jpg,3917_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2524,59.0,Male,2524_left.jpg,2524_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2595,75.0,Male,2595_left.jpg,2595_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3272,55.0,Female,3272_left.jpg,3272_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2543,49.0,Male,2543_left.jpg,2543_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2973,63.0,Female,2973_left.jpg,2973_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2912,40.0,Male,2912_left.jpg,2912_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2728,36.0,Female,2728_left.jpg,2728_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3014,55.0,Female,3014_left.jpg,3014_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3063,53.0,Male,3063_left.jpg,3063_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3096,71.0,Female,3096_left.jpg,3096_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3087,54.0,Female,3087_left.jpg,3087_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3687,58.0,Female,3687_left.jpg,3687_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2493,40.0,Male,2493_left.jpg,2493_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2576,67.0,Male,2576_left.jpg,2576_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3893,61.0,Female,3893_left.jpg,3893_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3327,68.0,Male,3327_left.jpg,3327_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3837,62.0,Male,3837_left.jpg,3837_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2515,39.0,Male,2515_left.jpg,2515_right.jpg,normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2623,45.0,Female,2623_left.jpg,2623_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3204,62.0,Male,3204_left.jpg,3204_right.jpg,normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3885,59.0,Female,3885_left.jpg,3885_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3607,47.0,Female,3607_left.jpg,3607_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3075,35.0,Male,3075_left.jpg,3075_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2902,60.0,Male,2902_left.jpg,2902_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2725,47.0,Male,2725_left.jpg,2725_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2959,66.0,Female,2959_left.jpg,2959_right.jpg,lens dust，normal fundus,normal fundus，lens dust,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2371,57.0,Female,2371_left.jpg,2371_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3081,67.0,Female,3081_left.jpg,3081_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2539,52.0,Female,2539_left.jpg,2539_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3869,67.0,Male,3869_left.jpg,3869_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3043,68.0,Female,3043_left.jpg,3043_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3323,53.0,Female,3323_left.jpg,3323_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3039,70.0,Male,3039_left.jpg,3039_right.jpg,lens dust，normal fundus,normal fundus，lens dust,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2674,47.0,Male,2674_left.jpg,2674_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2892,72.0,Male,2892_left.jpg,2892_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3819,56.0,Male,3819_left.jpg,3819_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3499,56.0,Female,3499_left.jpg,3499_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3356,47.0,Male,3356_left.jpg,3356_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3778,50.0,Male,3778_left.jpg,3778_right.jpg,"lens dust,normal fundus","lens dust,normal fundus",1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3749,43.0,Male,3749_left.jpg,3749_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2508,74.0,Male,2508_left.jpg,2508_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2733,56.0,Male,2733_left.jpg,2733_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2367,75.0,Female,2367_left.jpg,2367_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3628,56.0,Male,3628_left.jpg,3628_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3309,56.0,Male,3309_left.jpg,3309_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2563,49.0,Male,2563_left.jpg,2563_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3018,45.0,Male,3018_left.jpg,3018_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3317,47.0,Male,3317_left.jpg,3317_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3068,58.0,Male,3068_left.jpg,3068_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2558,65.0,Male,2558_left.jpg,2558_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3381,65.0,Female,3381_left.jpg,3381_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3752,67.0,Male,3752_left.jpg,3752_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3316,70.0,Female,3316_left.jpg,3316_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3585,52.0,Male,3585_left.jpg,3585_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3508,54.0,Female,3508_left.jpg,3508_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3219,69.0,Male,3219_left.jpg,3219_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3347,63.0,Female,3347_left.jpg,3347_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2836,53.0,Male,2836_left.jpg,2836_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3409,57.0,Female,3409_left.jpg,3409_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+1072,54.0,Female,1072_left.jpg,1072_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3840,69.0,Female,3840_left.jpg,3840_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3252,70.0,Female,3252_left.jpg,3252_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3911,50.0,Male,3911_left.jpg,3911_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3645,54.0,Male,3645_left.jpg,3645_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3405,52.0,Male,3405_left.jpg,3405_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3121,69.0,Male,3121_left.jpg,3121_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3104,63.0,Male,3104_left.jpg,3104_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2578,44.0,Male,2578_left.jpg,2578_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3460,58.0,Female,3460_left.jpg,3460_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3229,70.0,Male,3229_left.jpg,3229_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2640,49.0,Male,2640_left.jpg,2640_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3242,46.0,Male,3242_left.jpg,3242_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2883,72.0,Male,2883_left.jpg,2883_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3062,83.0,Female,3062_left.jpg,3062_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2851,40.0,Male,2851_left.jpg,2851_right.jpg,lens dust，normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2449,48.0,Female,2449_left.jpg,2449_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2592,38.0,Male,2592_left.jpg,2592_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2691,54.0,Female,2691_left.jpg,2691_right.jpg,normal fundus，lens dust,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2919,63.0,Male,2919_left.jpg,2919_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2442,54.0,Male,2442_left.jpg,2442_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2974,35.0,Female,2974_left.jpg,2974_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3035,80.0,Female,3035_left.jpg,3035_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3616,34.0,Female,3616_left.jpg,3616_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3057,55.0,Female,3057_left.jpg,3057_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3080,76.0,Male,3080_left.jpg,3080_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3771,62.0,Male,3771_left.jpg,3771_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2745,48.0,Male,2745_left.jpg,2745_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3397,51.0,Male,3397_left.jpg,3397_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3910,65.0,Female,3910_left.jpg,3910_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3599,42.0,Male,3599_left.jpg,3599_right.jpg,lens dust,lens dust,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3907,47.0,Female,3907_left.jpg,3907_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2533,56.0,Female,2533_left.jpg,2533_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2884,82.0,Female,2884_left.jpg,2884_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+4264,56.0,Female,4264_left.jpg,4264_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2679,51.0,Female,2679_left.jpg,2679_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2732,43.0,Female,2732_left.jpg,2732_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2687,52.0,Male,2687_left.jpg,2687_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3510,55.0,Male,3510_left.jpg,3510_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3130,75.0,Male,3130_left.jpg,3130_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2673,65.0,Male,2673_left.jpg,2673_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2395,70.0,Male,2395_left.jpg,2395_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3139,54.0,Female,3139_left.jpg,3139_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2982,64.0,Female,2982_left.jpg,2982_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3793,62.0,Female,3793_left.jpg,3793_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2565,59.0,Female,2565_left.jpg,2565_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3380,60.0,Female,3380_left.jpg,3380_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3553,63.0,Female,3553_left.jpg,3553_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3733,60.0,Male,3733_left.jpg,3733_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2809,60.0,Female,2809_left.jpg,2809_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2977,64.0,Male,2977_left.jpg,2977_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3125,52.0,Male,3125_left.jpg,3125_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2726,48.0,Female,2726_left.jpg,2726_right.jpg,normal fundus，lens dust,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2778,56.0,Female,2778_left.jpg,2778_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3588,61.0,Male,3588_left.jpg,3588_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3407,52.0,Male,3407_left.jpg,3407_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3577,68.0,Male,3577_left.jpg,3577_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3578,23.0,Male,3578_left.jpg,3578_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3037,80.0,Female,3037_left.jpg,3037_right.jpg,lens dust，normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2689,41.0,Female,2689_left.jpg,2689_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3668,53.0,Male,3668_left.jpg,3668_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2710,52.0,Male,2710_left.jpg,2710_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2499,74.0,Female,2499_left.jpg,2499_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2858,50.0,Female,2858_left.jpg,2858_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3270,46.0,Male,3270_left.jpg,3270_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2474,58.0,Female,2474_left.jpg,2474_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2434,54.0,Male,2434_left.jpg,2434_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3922,64.0,Female,3922_left.jpg,3922_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3805,62.0,Male,3805_left.jpg,3805_right.jpg,"lens dust,normal fundus","lens dust,normal fundus",1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3374,55.0,Female,3374_left.jpg,3374_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3438,67.0,Male,3438_left.jpg,3438_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2553,54.0,Female,2553_left.jpg,2553_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2941,55.0,Male,2941_left.jpg,2941_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3898,44.0,Female,3898_left.jpg,3898_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2916,61.0,Male,2916_left.jpg,2916_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3684,69.0,Male,3684_left.jpg,3684_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3395,45.0,Male,3395_left.jpg,3395_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2374,47.0,Female,2374_left.jpg,2374_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2767,59.0,Male,2767_left.jpg,2767_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2692,88.0,Female,2692_left.jpg,2692_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3378,55.0,Male,3378_left.jpg,3378_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2343,53.0,Male,2343_left.jpg,2343_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2519,61.0,Female,2519_left.jpg,2519_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2831,76.0,Female,2831_left.jpg,2831_right.jpg,normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3775,71.0,Male,3775_left.jpg,3775_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3465,36.0,Male,3465_left.jpg,3465_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2886,66.0,Male,2886_left.jpg,2886_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3426,73.0,Female,3426_left.jpg,3426_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3364,56.0,Male,3364_left.jpg,3364_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3745,49.0,Male,3745_left.jpg,3745_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2951,54.0,Male,2951_left.jpg,2951_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2943,45.0,Female,2943_left.jpg,2943_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3111,60.0,Male,3111_left.jpg,3111_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2446,53.0,Male,2446_left.jpg,2446_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3832,64.0,Male,3832_left.jpg,3832_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2473,31.0,Male,2473_left.jpg,2473_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3414,62.0,Male,3414_left.jpg,3414_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2427,51.0,Female,2427_left.jpg,2427_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3302,56.0,Male,3302_left.jpg,3302_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2490,60.0,Male,2490_left.jpg,2490_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3333,71.0,Male,3333_left.jpg,3333_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2573,61.0,Male,2573_left.jpg,2573_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2875,65.0,Female,2875_left.jpg,2875_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3212,64.0,Male,3212_left.jpg,3212_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2547,59.0,Male,2547_left.jpg,2547_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2393,64.0,Female,2393_left.jpg,2393_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2708,59.0,Female,2708_left.jpg,2708_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3573,38.0,Female,3573_left.jpg,3573_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2972,54.0,Female,2972_left.jpg,2972_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3135,45.0,Male,3135_left.jpg,3135_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2840,67.0,Male,2840_left.jpg,2840_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3181,43.0,Female,3181_left.jpg,3181_right.jpg,lens dust，normal fundus,normal fundus，lens dust,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2842,45.0,Female,2842_left.jpg,2842_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2879,53.0,Male,2879_left.jpg,2879_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3297,65.0,Female,3297_left.jpg,3297_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3306,62.0,Male,3306_left.jpg,3306_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3456,42.0,Female,3456_left.jpg,3456_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2594,61.0,Male,2594_left.jpg,2594_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3758,63.0,Male,3758_left.jpg,3758_right.jpg,"lens dust,normal fundus","lens dust,normal fundus",1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2450,55.0,Female,2450_left.jpg,2450_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3681,45.0,Female,3681_left.jpg,3681_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3446,56.0,Female,3446_left.jpg,3446_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3800,56.0,Female,3800_left.jpg,3800_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3804,61.0,Male,3804_left.jpg,3804_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3269,61.0,Male,3269_left.jpg,3269_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3918,55.0,Male,3918_left.jpg,3918_right.jpg,"normal fundus,lens dust",normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3525,43.0,Female,3525_left.jpg,3525_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2681,66.0,Female,2681_left.jpg,2681_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3474,42.0,Female,3474_left.jpg,3474_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3003,59.0,Male,3003_left.jpg,3003_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3741,60.0,Male,3741_left.jpg,3741_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2900,65.0,Male,2900_left.jpg,2900_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2643,28.0,Male,2643_left.jpg,2643_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3772,69.0,Female,3772_left.jpg,3772_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3253,64.0,Female,3253_left.jpg,3253_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2844,50.0,Male,2844_left.jpg,2844_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2939,53.0,Male,2939_left.jpg,2939_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3602,56.0,Male,3602_left.jpg,3602_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2351,51.0,Male,2351_left.jpg,2351_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3764,58.0,Male,3764_left.jpg,3764_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3529,66.0,Male,3529_left.jpg,3529_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2494,45.0,Male,2494_left.jpg,2494_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3624,60.0,Female,3624_left.jpg,3624_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3623,80.0,Female,3623_left.jpg,3623_right.jpg,"lens dust,normal fundus",normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3575,55.0,Male,3575_left.jpg,3575_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3101,59.0,Male,3101_left.jpg,3101_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3285,54.0,Female,3285_left.jpg,3285_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3920,56.0,Male,3920_left.jpg,3920_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3190,51.0,Male,3190_left.jpg,3190_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3735,70.0,Male,3735_left.jpg,3735_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3828,54.0,Female,3828_left.jpg,3828_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3231,58.0,Female,3231_left.jpg,3231_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3254,46.0,Male,3254_left.jpg,3254_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3896,76.0,Female,3896_left.jpg,3896_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2723,48.0,Male,2723_left.jpg,2723_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2401,57.0,Female,2401_left.jpg,2401_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2548,49.0,Male,2548_left.jpg,2548_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3186,53.0,Male,3186_left.jpg,3186_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3626,62.0,Male,3626_left.jpg,3626_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2526,62.0,Female,2526_left.jpg,2526_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2347,74.0,Female,2347_left.jpg,2347_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2829,47.0,Male,2829_left.jpg,2829_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3335,65.0,Female,3335_left.jpg,3335_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3216,81.0,Male,3216_left.jpg,3216_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3209,62.0,Male,3209_left.jpg,3209_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3924,70.0,Male,3924_left.jpg,3924_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3434,56.0,Male,3434_left.jpg,3434_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2404,36.0,Male,2404_left.jpg,2404_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2865,63.0,Female,2865_left.jpg,2865_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3170,69.0,Male,3170_left.jpg,3170_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2861,78.0,Male,2861_left.jpg,2861_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3652,58.0,Female,3652_left.jpg,3652_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2402,57.0,Male,2402_left.jpg,2402_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3586,64.0,Male,3586_left.jpg,3586_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3142,61.0,Male,3142_left.jpg,3142_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2738,55.0,Male,2738_left.jpg,2738_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2389,64.0,Male,2389_left.jpg,2389_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2978,70.0,Male,2978_left.jpg,2978_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+8,59.0,Male,8_left.jpg,8_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+1060,54.0,Male,1060_left.jpg,1060_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2559,52.0,Male,2559_left.jpg,2559_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2432,45.0,Female,2432_left.jpg,2432_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3688,57.0,Female,3688_left.jpg,3688_right.jpg,normal fundus,"lens dust,normal fundus",1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3701,49.0,Male,3701_left.jpg,3701_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3821,61.0,Female,3821_left.jpg,3821_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3263,51.0,Female,3263_left.jpg,3263_right.jpg,normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3542,50.0,Male,3542_left.jpg,3542_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2501,50.0,Male,2501_left.jpg,2501_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2957,62.0,Female,2957_left.jpg,2957_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3647,52.0,Male,3647_left.jpg,3647_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2897,66.0,Male,2897_left.jpg,2897_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3056,52.0,Male,3056_left.jpg,3056_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2779,44.0,Male,2779_left.jpg,2779_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3560,43.0,Male,3560_left.jpg,3560_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+939,41.0,Female,939_left.jpg,939_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3501,46.0,Female,3501_left.jpg,3501_right.jpg,normal fundus,"lens dust,normal fundus",1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3400,53.0,Female,3400_left.jpg,3400_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2983,42.0,Male,2983_left.jpg,2983_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2893,62.0,Female,2893_left.jpg,2893_right.jpg,lens dust，normal fundus,normal fundus，lens dust,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3355,63.0,Female,3355_left.jpg,3355_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3861,43.0,Male,3861_left.jpg,3861_right.jpg,lens dust,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3504,71.0,Female,3504_left.jpg,3504_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3660,72.0,Female,3660_left.jpg,3660_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2667,68.0,Female,2667_left.jpg,2667_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2774,71.0,Female,2774_left.jpg,2774_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3806,41.0,Male,3806_left.jpg,3806_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3609,63.0,Male,3609_left.jpg,3609_right.jpg,"normal fundus,lens dust",normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2871,57.0,Male,2871_left.jpg,2871_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3421,40.0,Male,3421_left.jpg,3421_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3666,67.0,Female,3666_left.jpg,3666_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3497,56.0,Male,3497_left.jpg,3497_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3487,56.0,Male,3487_left.jpg,3487_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3859,56.0,Female,3859_left.jpg,3859_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3667,45.0,Male,3667_left.jpg,3667_right.jpg,"lens dust,normal fundus","lens dust,normal fundus",1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2462,53.0,Male,2462_left.jpg,2462_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3117,55.0,Male,3117_left.jpg,3117_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3852,69.0,Female,3852_left.jpg,3852_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3244,45.0,Female,3244_left.jpg,3244_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3916,33.0,Female,3916_left.jpg,3916_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2342,76.0,Male,2342_left.jpg,2342_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3366,54.0,Female,3366_left.jpg,3366_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3095,74.0,Male,3095_left.jpg,3095_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+1,57.0,Male,1_left.jpg,1_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3448,63.0,Male,3448_left.jpg,3448_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2909,70.0,Female,2909_left.jpg,2909_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2904,26.0,Male,2904_left.jpg,2904_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2507,43.0,Male,2507_left.jpg,2507_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+1054,59.0,Male,1054_left.jpg,1054_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3769,50.0,Female,3769_left.jpg,3769_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2915,61.0,Female,2915_left.jpg,2915_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3879,56.0,Female,3879_left.jpg,3879_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3331,60.0,Female,3331_left.jpg,3331_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3541,84.0,Male,3541_left.jpg,3541_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3740,68.0,Male,3740_left.jpg,3740_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2568,65.0,Female,2568_left.jpg,2568_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3264,63.0,Male,3264_left.jpg,3264_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3894,67.0,Male,3894_left.jpg,3894_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2688,47.0,Male,2688_left.jpg,2688_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+832,61.0,Male,832_left.jpg,832_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3215,64.0,Male,3215_left.jpg,3215_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3328,51.0,Male,3328_left.jpg,3328_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2751,69.0,Female,2751_left.jpg,2751_right.jpg,lens dust，normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2550,55.0,Female,2550_left.jpg,2550_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2537,56.0,Male,2537_left.jpg,2537_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3185,63.0,Male,3185_left.jpg,3185_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2901,59.0,Male,2901_left.jpg,2901_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3618,47.0,Male,3618_left.jpg,3618_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2513,69.0,Male,2513_left.jpg,2513_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3670,47.0,Female,3670_left.jpg,3670_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3634,55.0,Female,3634_left.jpg,3634_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2880,49.0,Male,2880_left.jpg,2880_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3440,63.0,Male,3440_left.jpg,3440_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2615,72.0,Female,2615_left.jpg,2615_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3463,65.0,Female,3463_left.jpg,3463_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2826,54.0,Male,2826_left.jpg,2826_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2860,66.0,Female,2860_left.jpg,2860_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2922,69.0,Female,2922_left.jpg,2922_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2970,70.0,Female,2970_left.jpg,2970_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3051,56.0,Male,3051_left.jpg,3051_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3766,55.0,Female,3766_left.jpg,3766_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2426,54.0,Female,2426_left.jpg,2426_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3796,46.0,Male,3796_left.jpg,3796_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3767,58.0,Male,3767_left.jpg,3767_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3455,69.0,Male,3455_left.jpg,3455_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2935,61.0,Female,2935_left.jpg,2935_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3070,66.0,Female,3070_left.jpg,3070_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2441,60.0,Female,2441_left.jpg,2441_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3184,46.0,Male,3184_left.jpg,3184_right.jpg,normal fundus，lens dust,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3261,53.0,Male,3261_left.jpg,3261_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2830,60.0,Female,2830_left.jpg,2830_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3633,36.0,Female,3633_left.jpg,3633_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2696,50.0,Male,2696_left.jpg,2696_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3780,53.0,Male,3780_left.jpg,3780_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2934,43.0,Male,2934_left.jpg,2934_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2587,46.0,Male,2587_left.jpg,2587_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2520,69.0,Male,2520_left.jpg,2520_right.jpg,normal fundus,normal fundus，lens dust,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2669,50.0,Male,2669_left.jpg,2669_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3401,66.0,Male,3401_left.jpg,3401_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3855,55.0,Female,3855_left.jpg,3855_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3770,34.0,Female,3770_left.jpg,3770_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3218,60.0,Male,3218_left.jpg,3218_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3000,59.0,Female,3000_left.jpg,3000_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3818,58.0,Female,3818_left.jpg,3818_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3905,60.0,Male,3905_left.jpg,3905_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3002,61.0,Female,3002_left.jpg,3002_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2562,41.0,Female,2562_left.jpg,2562_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2936,42.0,Male,2936_left.jpg,2936_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3236,63.0,Male,3236_left.jpg,3236_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3682,62.0,Male,3682_left.jpg,3682_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2509,72.0,Female,2509_left.jpg,2509_right.jpg,normal fundus，lens dust,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3429,79.0,Male,3429_left.jpg,3429_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3729,66.0,Female,3729_left.jpg,3729_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2657,56.0,Female,2657_left.jpg,2657_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3114,35.0,Male,3114_left.jpg,3114_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2406,53.0,Male,2406_left.jpg,2406_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3583,71.0,Male,3583_left.jpg,3583_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3085,60.0,Female,3085_left.jpg,3085_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3200,57.0,Male,3200_left.jpg,3200_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2780,57.0,Male,2780_left.jpg,2780_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3608,45.0,Male,3608_left.jpg,3608_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3596,65.0,Female,3596_left.jpg,3596_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3723,61.0,Female,3723_left.jpg,3723_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2807,54.0,Male,2807_left.jpg,2807_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3103,78.0,Male,3103_left.jpg,3103_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3112,62.0,Male,3112_left.jpg,3112_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3850,65.0,Male,3850_left.jpg,3850_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2631,52.0,Male,2631_left.jpg,2631_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3704,53.0,Female,3704_left.jpg,3704_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3678,64.0,Female,3678_left.jpg,3678_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2992,74.0,Male,2992_left.jpg,2992_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+4463,61.0,Female,4463_left.jpg,4463_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3717,48.0,Male,3717_left.jpg,3717_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3143,66.0,Female,3143_left.jpg,3143_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3676,65.0,Female,3676_left.jpg,3676_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3007,59.0,Female,3007_left.jpg,3007_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3557,51.0,Male,3557_left.jpg,3557_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2649,66.0,Male,2649_left.jpg,2649_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2819,74.0,Female,2819_left.jpg,2819_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2950,45.0,Male,2950_left.jpg,2950_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2932,56.0,Male,2932_left.jpg,2932_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2436,42.0,Male,2436_left.jpg,2436_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2419,69.0,Female,2419_left.jpg,2419_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2564,60.0,Female,2564_left.jpg,2564_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3176,64.0,Female,3176_left.jpg,3176_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2947,65.0,Male,2947_left.jpg,2947_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2391,52.0,Female,2391_left.jpg,2391_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3462,70.0,Female,3462_left.jpg,3462_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2429,68.0,Female,2429_left.jpg,2429_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3026,66.0,Female,3026_left.jpg,3026_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3472,57.0,Female,3472_left.jpg,3472_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2958,61.0,Female,2958_left.jpg,2958_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3756,47.0,Male,3756_left.jpg,3756_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3931,19.0,Female,3931_left.jpg,3931_right.jpg,"lens dust,normal fundus","normal fundus,lens dust",1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3479,60.0,Female,3479_left.jpg,3479_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2622,59.0,Male,2622_left.jpg,2622_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2963,72.0,Male,2963_left.jpg,2963_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2590,50.0,Female,2590_left.jpg,2590_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2668,45.0,Male,2668_left.jpg,2668_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2662,49.0,Female,2662_left.jpg,2662_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3179,75.0,Male,3179_left.jpg,3179_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2986,75.0,Male,2986_left.jpg,2986_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3376,53.0,Female,3376_left.jpg,3376_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+84,51.0,Female,84_left.jpg,84_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3074,74.0,Male,3074_left.jpg,3074_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2633,62.0,Female,2633_left.jpg,2633_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3550,40.0,Male,3550_left.jpg,3550_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3238,55.0,Male,3238_left.jpg,3238_right.jpg,lens dust，normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2964,48.0,Male,2964_left.jpg,2964_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2605,64.0,Male,2605_left.jpg,2605_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2355,35.0,Male,2355_left.jpg,2355_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3475,59.0,Male,3475_left.jpg,3475_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2946,64.0,Female,2946_left.jpg,2946_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3776,54.0,Male,3776_left.jpg,3776_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3128,43.0,Female,3128_left.jpg,3128_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3537,50.0,Male,3537_left.jpg,3537_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2437,74.0,Male,2437_left.jpg,2437_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3360,49.0,Male,3360_left.jpg,3360_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2862,51.0,Female,2862_left.jpg,2862_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3731,77.0,Female,3731_left.jpg,3731_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3457,48.0,Male,3457_left.jpg,3457_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3372,74.0,Female,3372_left.jpg,3372_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2895,33.0,Male,2895_left.jpg,2895_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2346,47.0,Female,2346_left.jpg,2346_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2693,35.0,Female,2693_left.jpg,2693_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3604,51.0,Female,3604_left.jpg,3604_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2953,47.0,Male,2953_left.jpg,2953_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2944,64.0,Female,2944_left.jpg,2944_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2381,35.0,Male,2381_left.jpg,2381_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2372,80.0,Female,2372_left.jpg,2372_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3571,77.0,Female,3571_left.jpg,3571_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2848,61.0,Female,2848_left.jpg,2848_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3277,55.0,Male,3277_left.jpg,3277_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3202,62.0,Male,3202_left.jpg,3202_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3412,70.0,Female,3412_left.jpg,3412_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3408,72.0,Male,3408_left.jpg,3408_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3587,42.0,Female,3587_left.jpg,3587_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2755,61.0,Male,2755_left.jpg,2755_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+4571,51.0,Male,4571_left.jpg,4571_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2718,45.0,Male,2718_left.jpg,2718_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2656,29.0,Male,2656_left.jpg,2656_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3250,44.0,Male,3250_left.jpg,3250_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2772,41.0,Male,2772_left.jpg,2772_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3144,56.0,Female,3144_left.jpg,3144_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3665,43.0,Female,3665_left.jpg,3665_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3174,66.0,Female,3174_left.jpg,3174_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2407,56.0,Female,2407_left.jpg,2407_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3417,66.0,Male,3417_left.jpg,3417_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2350,67.0,Female,2350_left.jpg,2350_right.jpg,normal fundus，lens dust,lens dust，normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2348,67.0,Female,2348_left.jpg,2348_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3177,66.0,Female,3177_left.jpg,3177_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3606,63.0,Male,3606_left.jpg,3606_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2788,58.0,Female,2788_left.jpg,2788_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2839,47.0,Male,2839_left.jpg,2839_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2898,54.0,Male,2898_left.jpg,2898_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3725,64.0,Male,3725_left.jpg,3725_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2770,59.0,Female,2770_left.jpg,2770_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3877,64.0,Male,3877_left.jpg,3877_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3126,41.0,Male,3126_left.jpg,3126_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2572,48.0,Female,2572_left.jpg,2572_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3314,37.0,Male,3314_left.jpg,3314_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3488,45.0,Female,3488_left.jpg,3488_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2709,47.0,Male,2709_left.jpg,2709_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3450,59.0,Male,3450_left.jpg,3450_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2555,51.0,Male,2555_left.jpg,2555_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2532,56.0,Female,2532_left.jpg,2532_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3781,53.0,Male,3781_left.jpg,3781_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2482,64.0,Male,2482_left.jpg,2482_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3783,52.0,Female,3783_left.jpg,3783_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2641,32.0,Female,2641_left.jpg,2641_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2885,56.0,Female,2885_left.jpg,2885_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3866,51.0,Male,3866_left.jpg,3866_right.jpg,normal fundus,lens dust,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3737,67.0,Female,3737_left.jpg,3737_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2716,62.0,Female,2716_left.jpg,2716_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2491,72.0,Male,2491_left.jpg,2491_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2783,51.0,Female,2783_left.jpg,2783_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2345,60.0,Male,2345_left.jpg,2345_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3210,60.0,Female,3210_left.jpg,3210_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2811,47.0,Female,2811_left.jpg,2811_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2833,84.0,Female,2833_left.jpg,2833_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3691,50.0,Female,3691_left.jpg,3691_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2773,71.0,Female,2773_left.jpg,2773_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3411,61.0,Male,3411_left.jpg,3411_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3892,61.0,Male,3892_left.jpg,3892_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3812,32.0,Male,3812_left.jpg,3812_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2776,54.0,Male,2776_left.jpg,2776_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3593,53.0,Male,3593_left.jpg,3593_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3827,55.0,Female,3827_left.jpg,3827_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2424,58.0,Female,2424_left.jpg,2424_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2492,43.0,Male,2492_left.jpg,2492_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3150,44.0,Female,3150_left.jpg,3150_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2917,48.0,Male,2917_left.jpg,2917_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3337,49.0,Male,3337_left.jpg,3337_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2380,67.0,Male,2380_left.jpg,2380_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2989,44.0,Male,2989_left.jpg,2989_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3692,66.0,Male,3692_left.jpg,3692_right.jpg,lens dust,lens dust,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3129,59.0,Male,3129_left.jpg,3129_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2616,52.0,Female,2616_left.jpg,2616_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2551,63.0,Female,2551_left.jpg,2551_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3113,63.0,Male,3113_left.jpg,3113_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3371,36.0,Male,3371_left.jpg,3371_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3715,59.0,Male,3715_left.jpg,3715_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2881,66.0,Male,2881_left.jpg,2881_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3878,62.0,Male,3878_left.jpg,3878_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2894,55.0,Male,2894_left.jpg,2894_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3496,57.0,Male,3496_left.jpg,3496_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3871,20.0,Female,3871_left.jpg,3871_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2398,55.0,Male,2398_left.jpg,2398_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2769,55.0,Female,2769_left.jpg,2769_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3078,53.0,Male,3078_left.jpg,3078_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3926,68.0,Female,3926_left.jpg,3926_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3403,59.0,Male,3403_left.jpg,3403_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3304,64.0,Female,3304_left.jpg,3304_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3324,41.0,Female,3324_left.jpg,3324_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2918,75.0,Male,2918_left.jpg,2918_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2913,68.0,Male,2913_left.jpg,2913_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2969,69.0,Female,2969_left.jpg,2969_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3572,79.0,Male,3572_left.jpg,3572_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2602,52.0,Female,2602_left.jpg,2602_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3077,52.0,Male,3077_left.jpg,3077_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3674,54.0,Male,3674_left.jpg,3674_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3669,72.0,Male,3669_left.jpg,3669_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2797,59.0,Male,2797_left.jpg,2797_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3073,63.0,Female,3073_left.jpg,3073_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3842,53.0,Male,3842_left.jpg,3842_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2998,49.0,Male,2998_left.jpg,2998_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3193,54.0,Female,3193_left.jpg,3193_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2824,60.0,Male,2824_left.jpg,2824_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2766,37.0,Female,2766_left.jpg,2766_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3594,71.0,Female,3594_left.jpg,3594_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3730,56.0,Female,3730_left.jpg,3730_right.jpg,"lens dust,normal fundus","normal fundus,lens dust",1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2653,31.0,Male,2653_left.jpg,2653_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2651,55.0,Female,2651_left.jpg,2651_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2394,73.0,Female,2394_left.jpg,2394_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3024,52.0,Male,3024_left.jpg,3024_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3903,72.0,Male,3903_left.jpg,3903_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2927,56.0,Male,2927_left.jpg,2927_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3454,50.0,Female,3454_left.jpg,3454_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3120,67.0,Male,3120_left.jpg,3120_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3724,68.0,Female,3724_left.jpg,3724_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3653,60.0,Male,3653_left.jpg,3653_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3167,57.0,Female,3167_left.jpg,3167_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3301,46.0,Male,3301_left.jpg,3301_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3847,56.0,Male,3847_left.jpg,3847_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3696,50.0,Female,3696_left.jpg,3696_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3600,59.0,Female,3600_left.jpg,3600_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2593,66.0,Female,2593_left.jpg,2593_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3091,24.0,Male,3091_left.jpg,3091_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3865,63.0,Male,3865_left.jpg,3865_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3243,56.0,Female,3243_left.jpg,3243_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2870,45.0,Male,2870_left.jpg,2870_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2575,47.0,Female,2575_left.jpg,2575_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2921,60.0,Male,2921_left.jpg,2921_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2400,68.0,Male,2400_left.jpg,2400_right.jpg,lens dust，normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3339,55.0,Female,3339_left.jpg,3339_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3519,39.0,Female,3519_left.jpg,3519_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2984,53.0,Male,2984_left.jpg,2984_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2850,44.0,Male,2850_left.jpg,2850_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3221,53.0,Male,3221_left.jpg,3221_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2658,48.0,Male,2658_left.jpg,2658_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2719,67.0,Female,2719_left.jpg,2719_right.jpg,normal fundus，lens dust,normal fundus，lens dust,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3322,71.0,Male,3322_left.jpg,3322_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3533,61.0,Male,3533_left.jpg,3533_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2352,40.0,Male,2352_left.jpg,2352_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3558,59.0,Female,3558_left.jpg,3558_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2754,51.0,Male,2754_left.jpg,2754_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2966,52.0,Male,2966_left.jpg,2966_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3790,65.0,Female,3790_left.jpg,3790_right.jpg,"lens dust,normal fundus","lens dust,normal fundus",1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2931,67.0,Male,2931_left.jpg,2931_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2583,66.0,Male,2583_left.jpg,2583_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3208,67.0,Male,3208_left.jpg,3208_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2365,56.0,Male,2365_left.jpg,2365_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2523,53.0,Male,2523_left.jpg,2523_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2664,61.0,Male,2664_left.jpg,2664_right.jpg,normal fundus，lens dust,lens dust，normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3089,56.0,Male,3089_left.jpg,3089_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3010,65.0,Female,3010_left.jpg,3010_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2480,63.0,Female,2480_left.jpg,2480_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3363,62.0,Female,3363_left.jpg,3363_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2483,33.0,Male,2483_left.jpg,2483_right.jpg,normal fundus，lens dust,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3689,61.0,Female,3689_left.jpg,3689_right.jpg,"lens dust,normal fundus","lens dust,normal fundus",1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2530,55.0,Male,2530_left.jpg,2530_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3437,42.0,Female,3437_left.jpg,3437_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3482,60.0,Male,3482_left.jpg,3482_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2486,50.0,Female,2486_left.jpg,2486_right.jpg,normal fundus，lens dust,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2416,72.0,Female,2416_left.jpg,2416_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3431,51.0,Female,3431_left.jpg,3431_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3554,31.0,Female,3554_left.jpg,3554_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3166,43.0,Male,3166_left.jpg,3166_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3838,43.0,Female,3838_left.jpg,3838_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3880,48.0,Male,3880_left.jpg,3880_right.jpg,lens dust,lens dust,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3461,63.0,Male,3461_left.jpg,3461_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2672,28.0,Female,2672_left.jpg,2672_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2985,61.0,Female,2985_left.jpg,2985_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3683,44.0,Male,3683_left.jpg,3683_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3801,54.0,Male,3801_left.jpg,3801_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3638,62.0,Female,3638_left.jpg,3638_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3481,54.0,Male,3481_left.jpg,3481_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2561,32.0,Male,2561_left.jpg,2561_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2899,55.0,Female,2899_left.jpg,2899_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3436,58.0,Female,3436_left.jpg,3436_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3396,67.0,Male,3396_left.jpg,3396_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3526,86.0,Female,3526_left.jpg,3526_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3492,73.0,Male,3492_left.jpg,3492_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2724,75.0,Male,2724_left.jpg,2724_right.jpg,normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2525,34.0,Male,2525_left.jpg,2525_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2954,51.0,Male,2954_left.jpg,2954_right.jpg,normal fundus,normal fundus，lens dust,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3889,53.0,Male,3889_left.jpg,3889_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3509,46.0,Male,3509_left.jpg,3509_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3390,62.0,Female,3390_left.jpg,3390_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2846,87.0,Male,2846_left.jpg,2846_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3502,54.0,Female,3502_left.jpg,3502_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3765,69.0,Male,3765_left.jpg,3765_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3630,65.0,Female,3630_left.jpg,3630_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3413,68.0,Male,3413_left.jpg,3413_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2635,55.0,Female,2635_left.jpg,2635_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2435,28.0,Male,2435_left.jpg,2435_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3299,57.0,Male,3299_left.jpg,3299_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2777,78.0,Female,2777_left.jpg,2777_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2512,50.0,Male,2512_left.jpg,2512_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+4290,51.0,Male,4290_left.jpg,4290_right.jpg,low image quality,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3452,54.0,Female,3452_left.jpg,3452_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2764,48.0,Female,2764_left.jpg,2764_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3300,60.0,Female,3300_left.jpg,3300_right.jpg,normal fundus，lens dust,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2370,46.0,Female,2370_left.jpg,2370_right.jpg,normal fundus,normal fundus，lens dust,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3720,64.0,Male,3720_left.jpg,3720_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2510,66.0,Male,2510_left.jpg,2510_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2933,50.0,Female,2933_left.jpg,2933_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3753,60.0,Female,3753_left.jpg,3753_right.jpg,"lens dust,normal fundus","lens dust,normal fundus",1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3823,54.0,Male,3823_left.jpg,3823_right.jpg,lens dust,lens dust,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3281,58.0,Male,3281_left.jpg,3281_right.jpg,normal fundus，lens dust,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2476,70.0,Female,2476_left.jpg,2476_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3406,46.0,Female,3406_left.jpg,3406_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+4637,45.0,Male,4637_left.jpg,4637_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3644,45.0,Male,3644_left.jpg,3644_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3568,69.0,Male,3568_left.jpg,3568_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2787,41.0,Female,2787_left.jpg,2787_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2929,65.0,Female,2929_left.jpg,2929_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3656,74.0,Female,3656_left.jpg,3656_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3092,44.0,Female,3092_left.jpg,3092_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2956,49.0,Male,2956_left.jpg,2956_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3162,33.0,Male,3162_left.jpg,3162_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2768,67.0,Male,2768_left.jpg,2768_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3293,46.0,Male,3293_left.jpg,3293_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3858,26.0,Female,3858_left.jpg,3858_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3064,62.0,Female,3064_left.jpg,3064_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2813,65.0,Female,2813_left.jpg,2813_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2800,63.0,Female,2800_left.jpg,2800_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3841,75.0,Male,3841_left.jpg,3841_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2711,53.0,Female,2711_left.jpg,2711_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3727,45.0,Male,3727_left.jpg,3727_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3694,61.0,Female,3694_left.jpg,3694_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3476,56.0,Male,3476_left.jpg,3476_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2387,64.0,Female,2387_left.jpg,2387_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3703,67.0,Male,3703_left.jpg,3703_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3393,67.0,Female,3393_left.jpg,3393_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3797,69.0,Male,3797_left.jpg,3797_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2952,69.0,Female,2952_left.jpg,2952_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+4370,30.0,Male,4370_left.jpg,4370_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3498,46.0,Male,3498_left.jpg,3498_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3807,51.0,Male,3807_left.jpg,3807_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3816,62.0,Female,3816_left.jpg,3816_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3523,51.0,Male,3523_left.jpg,3523_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3613,30.0,Male,3613_left.jpg,3613_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2502,40.0,Male,2502_left.jpg,2502_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2514,62.0,Male,2514_left.jpg,2514_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2487,63.0,Male,2487_left.jpg,2487_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3728,39.0,Male,3728_left.jpg,3728_right.jpg,normal fundus,"lens dust,normal fundus",1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3909,56.0,Female,3909_left.jpg,3909_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2443,46.0,Male,2443_left.jpg,2443_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3789,62.0,Female,3789_left.jpg,3789_right.jpg,"lens dust,normal fundus","lens dust,normal fundus",1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3232,59.0,Female,3232_left.jpg,3232_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2410,61.0,Female,2410_left.jpg,2410_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3227,52.0,Male,3227_left.jpg,3227_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2397,58.0,Male,2397_left.jpg,2397_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2647,43.0,Male,2647_left.jpg,2647_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2814,62.0,Male,2814_left.jpg,2814_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3156,67.0,Male,3156_left.jpg,3156_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3495,56.0,Male,3495_left.jpg,3495_right.jpg,"lens dust,normal fundus",normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3148,47.0,Male,3148_left.jpg,3148_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3278,50.0,Male,3278_left.jpg,3278_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3353,42.0,Female,3353_left.jpg,3353_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3005,67.0,Female,3005_left.jpg,3005_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2980,54.0,Male,2980_left.jpg,2980_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3849,59.0,Female,3849_left.jpg,3849_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3228,56.0,Female,3228_left.jpg,3228_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3663,54.0,Female,3663_left.jpg,3663_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3563,74.0,Male,3563_left.jpg,3563_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2750,59.0,Male,2750_left.jpg,2750_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2727,66.0,Male,2727_left.jpg,2727_right.jpg,normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2373,44.0,Male,2373_left.jpg,2373_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3256,68.0,Male,3256_left.jpg,3256_right.jpg,lens dust，normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2412,60.0,Female,2412_left.jpg,2412_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2488,48.0,Female,2488_left.jpg,2488_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2737,56.0,Male,2737_left.jpg,2737_right.jpg,lens dust，normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2676,58.0,Female,2676_left.jpg,2676_right.jpg,lens dust，normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3925,56.0,Male,3925_left.jpg,3925_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3574,58.0,Female,3574_left.jpg,3574_right.jpg,normal fundus,"normal fundus,lens dust",1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3061,45.0,Male,3061_left.jpg,3061_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2529,59.0,Female,2529_left.jpg,2529_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3867,61.0,Female,3867_left.jpg,3867_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3159,62.0,Male,3159_left.jpg,3159_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2552,73.0,Male,2552_left.jpg,2552_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3422,75.0,Male,3422_left.jpg,3422_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3549,62.0,Male,3549_left.jpg,3549_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2489,50.0,Male,2489_left.jpg,2489_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3590,60.0,Male,3590_left.jpg,3590_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3719,66.0,Male,3719_left.jpg,3719_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2994,54.0,Male,2994_left.jpg,2994_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3538,63.0,Male,3538_left.jpg,3538_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2586,53.0,Female,2586_left.jpg,2586_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3713,51.0,Male,3713_left.jpg,3713_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3223,56.0,Male,3223_left.jpg,3223_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2707,60.0,Female,2707_left.jpg,2707_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3636,47.0,Male,3636_left.jpg,3636_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2816,55.0,Male,2816_left.jpg,2816_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2580,59.0,Male,2580_left.jpg,2580_right.jpg,lens dust，normal fundus,normal fundus，lens dust,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2854,28.0,Male,2854_left.jpg,2854_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3468,69.0,Male,3468_left.jpg,3468_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3685,56.0,Female,3685_left.jpg,3685_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3116,68.0,Female,3116_left.jpg,3116_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3203,74.0,Female,3203_left.jpg,3203_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2835,56.0,Female,2835_left.jpg,2835_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2636,51.0,Female,2636_left.jpg,2636_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3712,43.0,Female,3712_left.jpg,3712_right.jpg,lens dust,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2962,67.0,Female,2962_left.jpg,2962_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2781,56.0,Female,2781_left.jpg,2781_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3093,73.0,Female,3093_left.jpg,3093_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3736,56.0,Female,3736_left.jpg,3736_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3191,57.0,Male,3191_left.jpg,3191_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3635,53.0,Female,3635_left.jpg,3635_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2655,64.0,Male,2655_left.jpg,2655_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3004,66.0,Male,3004_left.jpg,3004_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3432,76.0,Female,3432_left.jpg,3432_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3881,60.0,Female,3881_left.jpg,3881_right.jpg,lens dust,lens dust,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3698,77.0,Male,3698_left.jpg,3698_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3102,43.0,Male,3102_left.jpg,3102_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2392,68.0,Female,2392_left.jpg,2392_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2538,58.0,Male,2538_left.jpg,2538_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3013,44.0,Male,3013_left.jpg,3013_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3211,35.0,Female,3211_left.jpg,3211_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3489,66.0,Female,3489_left.jpg,3489_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2637,60.0,Female,2637_left.jpg,2637_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3908,73.0,Female,3908_left.jpg,3908_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3305,86.0,Female,3305_left.jpg,3305_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3247,64.0,Female,3247_left.jpg,3247_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3391,46.0,Male,3391_left.jpg,3391_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3289,60.0,Female,3289_left.jpg,3289_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3524,65.0,Male,3524_left.jpg,3524_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3201,46.0,Male,3201_left.jpg,3201_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2868,53.0,Female,2868_left.jpg,2868_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2331,59.0,Male,2331_left.jpg,2331_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2604,64.0,Female,2604_left.jpg,2604_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3146,51.0,Female,3146_left.jpg,3146_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3856,50.0,Female,3856_left.jpg,3856_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2654,76.0,Male,2654_left.jpg,2654_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3122,49.0,Female,3122_left.jpg,3122_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3464,60.0,Male,3464_left.jpg,3464_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3248,82.0,Female,3248_left.jpg,3248_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2775,66.0,Male,2775_left.jpg,2775_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2661,45.0,Female,2661_left.jpg,2661_right.jpg,normal fundus，lens dust,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+2937,85.0,Female,2937_left.jpg,2937_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2468,53.0,Male,2468_left.jpg,2468_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2697,53.0,Female,2697_left.jpg,2697_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2375,73.0,Male,2375_left.jpg,2375_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2503,64.0,Female,2503_left.jpg,2503_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2386,62.0,Male,2386_left.jpg,2386_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2926,52.0,Female,2926_left.jpg,2926_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2601,67.0,Male,2601_left.jpg,2601_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3614,60.0,Female,3614_left.jpg,3614_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2458,52.0,Female,2458_left.jpg,2458_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2554,57.0,Male,2554_left.jpg,2554_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3318,57.0,Male,3318_left.jpg,3318_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3643,48.0,Male,3643_left.jpg,3643_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3707,62.0,Female,3707_left.jpg,3707_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3180,61.0,Female,3180_left.jpg,3180_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3897,53.0,Female,3897_left.jpg,3897_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2812,63.0,Female,2812_left.jpg,2812_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2817,57.0,Male,2817_left.jpg,2817_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3009,74.0,Female,3009_left.jpg,3009_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3106,48.0,Male,3106_left.jpg,3106_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3494,66.0,Male,3494_left.jpg,3494_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2834,59.0,Female,2834_left.jpg,2834_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3157,62.0,Female,3157_left.jpg,3157_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2518,56.0,Male,2518_left.jpg,2518_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3388,82.0,Female,3388_left.jpg,3388_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3887,48.0,Male,3887_left.jpg,3887_right.jpg,"normal fundus,lens dust",normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3240,57.0,Female,3240_left.jpg,3240_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3851,55.0,Male,3851_left.jpg,3851_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3511,74.0,Female,3511_left.jpg,3511_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+2825,64.0,Female,2825_left.jpg,2825_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2694,54.0,Male,2694_left.jpg,2694_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3387,56.0,Male,3387_left.jpg,3387_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2469,74.0,Female,2469_left.jpg,2469_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3283,63.0,Female,3283_left.jpg,3283_right.jpg,normal fundus,normal fundus，lens dust,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2335,55.0,Female,2335_left.jpg,2335_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3449,66.0,Female,3449_left.jpg,3449_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3655,56.0,Female,3655_left.jpg,3655_right.jpg,"lens dust,normal fundus",normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3631,38.0,Male,3631_left.jpg,3631_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2853,69.0,Female,2853_left.jpg,2853_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3534,55.0,Male,3534_left.jpg,3534_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2589,45.0,Male,2589_left.jpg,2589_right.jpg,lens dust，normal fundus,normal fundus，lens dust,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3274,39.0,Female,3274_left.jpg,3274_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3154,55.0,Female,3154_left.jpg,3154_right.jpg,normal fundus，lens dust,lens dust，normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2464,68.0,Female,2464_left.jpg,2464_right.jpg,lens dust，normal fundus,lens dust，normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2808,25.0,Male,2808_left.jpg,2808_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3543,40.0,Female,3543_left.jpg,3543_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3559,32.0,Male,3559_left.jpg,3559_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+2495,68.0,Female,2495_left.jpg,2495_right.jpg,lens dust，normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3512,55.0,Male,3512_left.jpg,3512_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3321,58.0,Male,3321_left.jpg,3321_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3875,86.0,Female,3875_left.jpg,3875_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,70+,1.2935730689751443
+3439,61.0,Female,3439_left.jpg,3439_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3451,65.0,Female,3451_left.jpg,3451_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3845,34.0,Male,3845_left.jpg,3845_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,<40,1.5365077073310274
+3020,45.0,Female,3020_left.jpg,3020_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3615,40.0,Female,3615_left.jpg,3615_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3742,60.0,Male,3742_left.jpg,3742_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2541,58.0,Male,2541_left.jpg,2541_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3649,48.0,Male,3649_left.jpg,3649_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3257,56.0,Male,3257_left.jpg,3257_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3008,54.0,Male,3008_left.jpg,3008_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2906,58.0,Male,2906_left.jpg,2906_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+3308,62.0,Female,3308_left.jpg,3308_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+3751,62.0,Male,3751_left.jpg,3751_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,60-69,0.8866625094815316
+2505,55.0,Female,2505_left.jpg,2505_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2608,54.0,Female,2608_left.jpg,2608_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2821,47.0,Female,2821_left.jpg,2821_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,40-49,1.0774454373383893
+3548,59.0,Male,3548_left.jpg,3548_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706
+2995,53.0,Male,2995_left.jpg,2995_right.jpg,normal fundus,normal fundus,1,0,0,0,0,0,0,0,50-59,0.8666456992606706

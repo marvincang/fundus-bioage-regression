@@ -1,0 +1,3 @@
+[submodule "AutoMorph"]
+	path = AutoMorph
+	url = https://github.com/rmaphoh/AutoMorph.git
