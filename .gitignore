@@ -232,3 +232,14 @@ __pycache__
 
 data/**/*.png
 data/**/*.jpg
+*.txt
+.DS_Store
+checkpoints/
+data/
+paper/
+logs/
+references/
+results/
+plan/
+literature/
+figures/

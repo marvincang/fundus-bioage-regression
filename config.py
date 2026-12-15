@@ -40,21 +40,28 @@ CFG = {
     "embed_dim": 1024,
     "proj_dim": 256,
     "dropout": 0.2,
-    "unfreeze_from_block": 12,  # Unfreeze blocks 12..23 + fc_norm
+    "unfreeze_from_block": 16,  # Unfreeze blocks 16..23 + fc_norm
 
     # Loss Hyperparameters
     "smooth_l1_beta_years": 2.0,  # Divided by train AGE_STD at runtime
     "freq_weight_alpha": 0.35,    # w_i = 1 / count_i^alpha (normalized to mean 1.0)
     "coral_bin_step": 3,          # 3-year uniform bins over [18, 90] -> 24 classes (23 thresholds)
     "focal_gamma": 1.0,           # Conservative default for Focal-CORAL
+    "focal_r_gamma": 0.5,         # Focusing exponent for Focal-R (Smooth L1)
+    "focal_r_scale": 1.0,         # Error scaling factor for Focal-R on Z-scored age
+    "nll_beta": 0.5,              # Beta-NLL exponent (0.0=vanilla NLL, 0.5=balanced MAE + uncertainty)
+    "nll_min_log_var": -4.0,      # Clamp lower bound on log_var (prevents FP16/BF16 overflow)
+    "nll_max_log_var": 4.0,       # Clamp upper bound on log_var
 
     # Optimization
-    "backbone_lr": 5e-5,
+    "drop_path_rate": 0.2,
+    "backbone_lr": 3e-5,
     "head_lr": 1e-4,
-    "weight_decay": 0.05,
-    "eta_min": 5e-6,
+    "weight_decay": 0.01,
+    "eta_min": 1e-6,
+    "warmup_epochs": 2,
     "num_epochs": 25,
-    "early_stopping_patience": 25,
+    "early_stopping_patience": 10,
     "batch_size": 8,              # 8 patients = 16 eyes per forward pass (bilateral doubling)
     "num_workers": 4,
     "seeds": [14, 25, 42],

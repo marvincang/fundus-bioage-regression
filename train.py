@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import os
 import random
 import time
@@ -51,13 +52,45 @@ def select_device(requested: str) -> torch.device:
     return torch.device("cpu")
 
 
+def build_warmup_cosine_scheduler(
+    optimizer: torch.optim.Optimizer,
+    total_epochs: int,
+    warmup_epochs: int,
+    eta_min: float,
+) -> torch.optim.lr_scheduler.LambdaLR:
+    """Linear warmup for backbone (eta_min -> backbone_lr) while head warms up at head_lr,
+    followed by cosine annealing down to eta_min for all parameter groups.
+    """
+    cosine_epochs = max(1, total_epochs - warmup_epochs)
+
+    def make_lambda(base_lr: float, is_backbone: bool):
+        min_factor = min(1.0, eta_min / max(base_lr, 1e-12))
+
+        def lr_lambda(step: int) -> float:
+            if warmup_epochs > 0 and step < warmup_epochs:
+                if is_backbone:
+                    return min_factor + (1.0 - min_factor) * (step / warmup_epochs)
+                return 1.0
+            progress = min(1.0, (step - warmup_epochs) / cosine_epochs)
+            cosine = 0.5 * (1.0 + math.cos(math.pi * progress))
+            return min_factor + (1.0 - min_factor) * cosine
+
+        return lr_lambda
+
+    lambdas = [
+        make_lambda(group["lr"], is_backbone=(group.get("group") == "backbone" or idx < 2))
+        for idx, group in enumerate(optimizer.param_groups)
+    ]
+    return torch.optim.lr_scheduler.LambdaLR(optimizer, lr_lambda=lambdas)
+
+
 def train_one_epoch(
     model: RETFoundAgeModel,
     loader: DataLoader,
     criterion: torch.nn.Module,
     optimizer: torch.optim.Optimizer,
     device: torch.device,
-    is_coral: bool,
+    head_type: str,
     num_classes: int,
     age_mean: float,
     age_std: float,
@@ -91,11 +124,15 @@ def train_one_epoch(
 
         with torch.amp.autocast(device_type=device_type, dtype=amp_dtype, enabled=use_amp):
             outputs = model(images)
-            if is_coral:
+            if head_type == "coral":
                 bins_2b = torch.cat([age_bin, age_bin], dim=0)
                 levels = labels_to_coral_levels(bins_2b, num_classes=num_classes)
                 loss = criterion(outputs, levels, weights_2b)
                 pred_years = decode_coral_expected_age(outputs.float(), min_age=min_age, bin_step=bin_step)
+            elif head_type == "heteroscedastic":
+                targets_2b = torch.cat([age_norm, age_norm], dim=0)
+                loss = criterion(outputs, targets_2b, weights_2b)
+                pred_years = outputs[:, 0].float() * age_std + age_mean
             else:
                 targets_2b = torch.cat([age_norm, age_norm], dim=0)
                 loss = criterion(outputs, targets_2b, weights_2b)
@@ -129,19 +166,26 @@ def evaluate_loader(
     model: RETFoundAgeModel,
     loader: DataLoader,
     device: torch.device,
-    is_coral: bool,
+    head_type: str,
     age_mean: float,
     age_std: float,
     min_age: int,
     bin_step: int,
+    min_log_var: float = CFG["nll_min_log_var"],
+    max_log_var: float = CFG["nll_max_log_var"],
 ) -> Tuple[Dict[str, float], pd.DataFrame]:
-    """Bilateral patient-level evaluation: average left & right eye predictions."""
+    """Bilateral patient-level evaluation.
+
+    Uses inverse-variance (precision) bilateral fusion for heteroscedastic heads,
+    and equal 50/50 averaging for deterministic regression / CORAL heads.
+    """
     model.eval()
     device_type = device.type
     use_amp = device_type in {"cuda", "mps"}
     amp_dtype = torch.float16 if device_type == "cuda" else torch.bfloat16
 
     patient_ids, left_preds, right_preds, mean_preds, true_ages = [], [], [], [], []
+    left_sigmas, right_sigmas, patient_sigmas = [], [], []
 
     for batch in tqdm(loader, desc="Evaluating", leave=False):
         left_img = batch["left_img"].to(device, non_blocking=True)
@@ -153,14 +197,36 @@ def evaluate_loader(
             out_l = model(left_img)
             out_r = model(right_img)
 
-        if is_coral:
+        if head_type == "coral":
             pred_l = decode_coral_expected_age(out_l.float(), min_age=min_age, bin_step=bin_step)
             pred_r = decode_coral_expected_age(out_r.float(), min_age=min_age, bin_step=bin_step)
+            pred_patient = 0.5 * (pred_l + pred_r)
+        elif head_type == "heteroscedastic":
+            mu_l = out_l[:, 0].float()
+            log_var_l = torch.clamp(out_l[:, 1].float(), min_log_var, max_log_var)
+            mu_r = out_r[:, 0].float()
+            log_var_r = torch.clamp(out_r[:, 1].float(), min_log_var, max_log_var)
+
+            # Precision weights (1 / variance) for inverse-variance bilateral fusion
+            prec_l = torch.exp(-log_var_l)
+            prec_r = torch.exp(-log_var_r)
+            mu_patient = (prec_l * mu_l + prec_r * mu_r) / (prec_l + prec_r + 1e-8)
+
+            pred_l = mu_l * age_std + age_mean
+            pred_r = mu_r * age_std + age_mean
+            pred_patient = mu_patient * age_std + age_mean
+
+            # Per-eye and fused predictive uncertainty in years
+            sigma_l = torch.exp(0.5 * log_var_l) * age_std
+            sigma_r = torch.exp(0.5 * log_var_r) * age_std
+            sigma_p = torch.rsqrt(prec_l + prec_r + 1e-8) * age_std
+            left_sigmas.extend(sigma_l.detach().cpu().numpy().tolist())
+            right_sigmas.extend(sigma_r.detach().cpu().numpy().tolist())
+            patient_sigmas.extend(sigma_p.detach().cpu().numpy().tolist())
         else:
             pred_l = out_l.float() * age_std + age_mean
             pred_r = out_r.float() * age_std + age_mean
-
-        pred_patient = 0.5 * (pred_l + pred_r)
+            pred_patient = 0.5 * (pred_l + pred_r)
 
         patient_ids.extend(pids.tolist())
         left_preds.extend(pred_l.detach().cpu().numpy().tolist())
@@ -172,7 +238,7 @@ def evaluate_loader(
     y_pred = np.array(mean_preds, dtype=np.float64)
     metrics = compute_age_metrics(y_true, y_pred)
 
-    pred_df = pd.DataFrame({
+    pred_data = {
         "ID": patient_ids,
         "true_age": true_ages,
         "pred_left": left_preds,
@@ -180,7 +246,15 @@ def evaluate_loader(
         "pred_age": mean_preds,
         "abs_err": np.abs(y_pred - y_true),
         "age_gap": y_pred - y_true,
-    })
+    }
+    if head_type == "heteroscedastic":
+        pred_data["sigma_left"] = left_sigmas
+        pred_data["sigma_right"] = right_sigmas
+        pred_data["sigma_patient"] = patient_sigmas
+        metrics["mean_sigma_eye"] = float(np.mean(left_sigmas + right_sigmas))
+        metrics["mean_sigma_patient"] = float(np.mean(patient_sigmas))
+
+    pred_df = pd.DataFrame(pred_data)
     return metrics, pred_df
 
 
@@ -190,18 +264,22 @@ def parse_args() -> argparse.Namespace:
         "--loss-fn",
         type=str,
         required=True,
-        choices=["smooth_l1", "weighted_smooth_l1", "coral", "focal_coral"],
+        choices=["smooth_l1", "weighted_smooth_l1", "coral", "focal_coral", "focal_r", "beta_nll"],
     )
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--run-id", type=str, default=None)
     parser.add_argument("--stream", type=str, choices=["raw", "clahe"], default="raw")
     parser.add_argument("--splits-dir", type=str, default=CFG["splits_dir"])
     parser.add_argument("--bin-step", type=int, default=CFG["coral_bin_step"])
-    parser.add_argument("--gamma", type=float, default=CFG["focal_gamma"])
+    parser.add_argument("--gamma", type=float, default=None)
+    parser.add_argument("--focal-r-scale", type=float, default=CFG["focal_r_scale"])
+    parser.add_argument("--nll-beta", type=float, default=CFG["nll_beta"])
     parser.add_argument("--epochs", type=int, default=CFG["num_epochs"])
     parser.add_argument("--batch-size", type=int, default=CFG["batch_size"])
     parser.add_argument("--backbone-lr", type=float, default=CFG["backbone_lr"])
     parser.add_argument("--head-lr", type=float, default=CFG["head_lr"])
+    parser.add_argument("--warmup-epochs", type=int, default=CFG["warmup_epochs"])
+    parser.add_argument("--unfreeze-from-block", type=int, default=CFG["unfreeze_from_block"])
     parser.add_argument("--patience", type=int, default=CFG["early_stopping_patience"])
     parser.add_argument("--num-workers", type=int, default=CFG["num_workers"])
     parser.add_argument("--device", type=str, default="auto")
@@ -230,8 +308,12 @@ def main() -> None:
     max_age = int(stats["max_age"])
 
     images_dir = Path(CFG["processed_raw_dir"] if args.stream == "raw" else CFG["processed_clahe_dir"])
-    is_coral = args.loss_fn in {"coral", "focal_coral"}
-    head_type = "coral" if is_coral else "regression"
+    if args.loss_fn in {"coral", "focal_coral"}:
+        head_type = "coral"
+    elif args.loss_fn == "beta_nll":
+        head_type = "heteroscedastic"
+    else:
+        head_type = "regression"
     num_classes = (max_age - min_age) // args.bin_step
 
     train_tf, eval_tf = build_transforms(CFG["image_size"])
@@ -268,15 +350,26 @@ def main() -> None:
         num_classes=num_classes,
         proj_dim=CFG["proj_dim"],
         dropout=CFG["dropout"],
-        unfreeze_from_block=CFG["unfreeze_from_block"],
+        unfreeze_from_block=args.unfreeze_from_block,
         model_name=CFG["model_name"],
+        drop_path_rate=CFG["drop_path_rate"]
     ).to(device)
+
+    focal_gamma = (
+        args.gamma
+        if args.gamma is not None
+        else (CFG["focal_r_gamma"] if args.loss_fn == "focal_r" else CFG["focal_gamma"])
+    )
 
     criterion = build_loss(
         loss_fn=args.loss_fn,
         age_std=age_std,
         beta_years=CFG["smooth_l1_beta_years"],
-        focal_gamma=args.gamma,
+        focal_gamma=focal_gamma,
+        focal_r_scale=args.focal_r_scale,
+        nll_beta=args.nll_beta,
+        min_log_var=CFG["nll_min_log_var"],
+        max_log_var=CFG["nll_max_log_var"],
     )
 
     param_groups = model.get_optimizer_param_groups(
@@ -285,8 +378,11 @@ def main() -> None:
         weight_decay=CFG["weight_decay"],
     )
     optimizer = torch.optim.AdamW(param_groups)
-    scheduler = torch.optim.lr_scheduler.CosineAnnealingLR(
-        optimizer, T_max=args.epochs, eta_min=CFG["eta_min"]
+    scheduler = build_warmup_cosine_scheduler(
+        optimizer,
+        total_epochs=args.epochs,
+        warmup_epochs=args.warmup_epochs,
+        eta_min=CFG["eta_min"],
     )
     scaler = torch.amp.GradScaler("cuda") if device.type == "cuda" else None
 
@@ -298,13 +394,19 @@ def main() -> None:
         "head_type": head_type,
         "bin_step": args.bin_step,
         "num_classes": num_classes,
-        "focal_gamma": args.gamma,
+        "focal_gamma": focal_gamma,
+        "focal_r_scale": args.focal_r_scale,
+        "nll_beta": args.nll_beta,
+        "nll_min_log_var": CFG["nll_min_log_var"],
+        "nll_max_log_var": CFG["nll_max_log_var"],
         "epochs": args.epochs,
+        "warmup_epochs": args.warmup_epochs,
         "batch_size_patients": args.batch_size,
         "backbone_lr": args.backbone_lr,
         "head_lr": args.head_lr,
+        "eta_min": CFG["eta_min"],
         "weight_decay": CFG["weight_decay"],
-        "unfreeze_from_block": CFG["unfreeze_from_block"],
+        "unfreeze_from_block": args.unfreeze_from_block,
         "age_mean": age_mean,
         "age_std": age_std,
         "min_age": min_age,
@@ -330,13 +432,15 @@ def main() -> None:
     for epoch in range(1, args.epochs + 1):
         t0 = time.time()
         train_loss, train_mae = train_one_epoch(
-            model, train_loader, criterion, optimizer, device, is_coral, num_classes,
+            model, train_loader, criterion, optimizer, device, head_type, num_classes,
             age_mean, age_std, min_age, args.bin_step, scaler,
         )
         val_metrics, _ = evaluate_loader(
-            model, val_loader, device, is_coral, age_mean, age_std, min_age, args.bin_step
+            model, val_loader, device, head_type, age_mean, age_std, min_age, args.bin_step,
+            min_log_var=CFG["nll_min_log_var"], max_log_var=CFG["nll_max_log_var"],
         )
         bb_lr = optimizer.param_groups[0]["lr"]
+        hd_lr = optimizer.param_groups[2]["lr"]
         scheduler.step()
         elapsed = time.time() - t0
 
@@ -345,6 +449,7 @@ def main() -> None:
             "train_loss": train_loss,
             "train_mae": train_mae,
             "backbone_lr": bb_lr,
+            "head_lr": hd_lr,
             "elapsed_sec": elapsed,
             **{f"val_{k}": v for k, v in val_metrics.items()},
         }
@@ -385,10 +490,12 @@ def main() -> None:
     model.load_state_dict(best_ckpt["model_state_dict"])
 
     val_metrics, val_preds = evaluate_loader(
-        model, val_loader, device, is_coral, age_mean, age_std, min_age, args.bin_step
+        model, val_loader, device, head_type, age_mean, age_std, min_age, args.bin_step,
+        min_log_var=CFG["nll_min_log_var"], max_log_var=CFG["nll_max_log_var"],
     )
     test_metrics, test_preds = evaluate_loader(
-        model, test_loader, device, is_coral, age_mean, age_std, min_age, args.bin_step
+        model, test_loader, device, head_type, age_mean, age_std, min_age, args.bin_step,
+        min_log_var=CFG["nll_min_log_var"], max_log_var=CFG["nll_max_log_var"],
     )
 
     val_preds.to_csv(ckpt_dir / "val_predictions.csv", index=False)

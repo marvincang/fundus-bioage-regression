@@ -33,12 +33,16 @@ LOSS_LABELS = {
     "weighted_smooth_l1": "Freq-Weighted Smooth L1",
     "coral": "Standard CORAL",
     "focal_coral": "Focal-CORAL",
+    "focal_r": "Focal-R",
+    "beta_nll": "Heteroscedastic Gaussian NLL",
 }
 LOSS_COLORS = {
     "smooth_l1": "#1f77b4",
     "weighted_smooth_l1": "#2ca02c",
     "coral": "#d62728",
     "focal_coral": "#9467bd",
+    "focal_r": "#8c564b",
+    "beta_nll": "#ff7f0e",
 }
 
 

@@ -97,12 +97,13 @@ def _run_paired_wilcoxon(runs_dir: Path, per_run_df: pd.DataFrame, out_dir: Path
     base_merged["abs_err"] = np.abs(base_merged["pred_age"] - base_merged["true_age"])
 
     stat_rows = []
-    for loss_fn in ["weighted_smooth_l1", "coral", "focal_coral"]:
+    for loss_fn in ["weighted_smooth_l1", "focal_r", "beta_nll", "coral", "focal_coral"]:
+        default_gamma = CFG["focal_r_gamma"] if loss_fn == "focal_r" else CFG["focal_gamma"]
         arm_runs = per_run_df[
             (per_run_df["loss_fn"] == loss_fn)
             & (per_run_df["stream"] == "raw")
             & (per_run_df["bin_step"] == CFG["coral_bin_step"])
-            & (per_run_df["focal_gamma"] == CFG["focal_gamma"])
+            & (per_run_df["focal_gamma"] == default_gamma)
         ]
         if arm_runs.empty:
             continue
@@ -165,10 +166,11 @@ def evaluate_retinal_age_gap(
     ).to(device)
     model.load_state_dict(ckpt["model_state_dict"])
 
-    is_coral = rc["head_type"] == "coral"
     _, pred_df = evaluate_loader(
-        model, loader, device, is_coral,
+        model, loader, device, rc["head_type"],
         rc["age_mean"], rc["age_std"], rc["min_age"], rc["bin_step"],
+        min_log_var=rc.get("nll_min_log_var", CFG["nll_min_log_var"]),
+        max_log_var=rc.get("nll_max_log_var", CFG["nll_max_log_var"]),
     )
 
     meta_df = pd.read_csv(diseased_csv)

@@ -40,8 +40,9 @@ class RETFoundAgeModel(nn.Module):
         blocks.(unfreeze_from)..23 and fc_norm unfrozen.
       - Shared neck: LayerNorm(1024) -> Linear(1024, 256) -> GELU -> Dropout(dropout).
       - Final layer (ONLY difference between arms):
-          * head_type == 'regression': nn.Linear(256, 1)
-          * head_type == 'coral':      CoralLayer(256, num_classes)
+          * head_type == 'regression':      nn.Linear(256, 1)
+          * head_type == 'heteroscedastic': nn.Linear(256, 2) -> [mu, log_var]
+          * head_type == 'coral':           CoralLayer(256, num_classes)
     """
 
     def __init__(
@@ -51,11 +52,12 @@ class RETFoundAgeModel(nn.Module):
         num_classes: int = 24,
         proj_dim: int = 256,
         dropout: float = 0.2,
-        unfreeze_from_block: int = 12,
+        unfreeze_from_block: int = 16,
         model_name: str = "vit_large_patch16_224",
+        drop_path_rate: float = 0.2
     ) -> None:
         super().__init__()
-        if head_type not in {"regression", "coral"}:
+        if head_type not in {"regression", "coral", "heteroscedastic"}:
             raise ValueError(f"Unsupported head_type: {head_type}")
 
         self.head_type = head_type
@@ -67,6 +69,7 @@ class RETFoundAgeModel(nn.Module):
             pretrained=False,
             num_classes=0,
             global_pool="avg",
+            drop_path_rate=drop_path_rate
         )
         if weights_path is not None:
             self._load_retfound_weights(Path(weights_path))
@@ -83,6 +86,9 @@ class RETFoundAgeModel(nn.Module):
 
         if head_type == "regression":
             self.head: nn.Module = nn.Linear(proj_dim, 1)
+            nn.init.zeros_(self.head.bias)
+        elif head_type == "heteroscedastic":
+            self.head = nn.Linear(proj_dim, 2)
             nn.init.zeros_(self.head.bias)
         else:
             self.head = CoralLayer(proj_dim, num_classes=num_classes)
@@ -155,10 +161,10 @@ class RETFoundAgeModel(nn.Module):
                     hd_decay.append(param)
 
         return [
-            {"params": bb_decay, "lr": backbone_lr, "weight_decay": weight_decay},
-            {"params": bb_no_decay, "lr": backbone_lr, "weight_decay": 0.0},
-            {"params": hd_decay, "lr": head_lr, "weight_decay": weight_decay},
-            {"params": hd_no_decay, "lr": head_lr, "weight_decay": 0.0},
+            {"params": bb_decay, "lr": backbone_lr, "weight_decay": weight_decay, "group": "backbone"},
+            {"params": bb_no_decay, "lr": backbone_lr, "weight_decay": 0.0, "group": "backbone"},
+            {"params": hd_decay, "lr": head_lr, "weight_decay": weight_decay, "group": "head"},
+            {"params": hd_no_decay, "lr": head_lr, "weight_decay": 0.0, "group": "head"},
         ]
 
     def forward(self, x: torch.Tensor) -> torch.Tensor:

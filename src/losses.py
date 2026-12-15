@@ -1,10 +1,12 @@
 """Controlled loss functions for continuous vs. ordinal retinal age estimation.
 
-Implements the 4 experimental arms:
+Implements the 6 experimental arms:
   1. smooth_l1          : Standard Smooth L1 on Z-score normalized age
   2. weighted_smooth_l1 : Inverse-frequency weighted Smooth L1 on Z-score normalized age
   3. coral              : Standard CORAL binary cross-entropy across (K-1) thresholds
   4. focal_coral        : Focal-modulated CORAL loss weighting each threshold by (1 - p_t)^gamma
+  5. focal_r            : Focal-R Smooth L1 loss weighting each sample by (2*sigmoid(scale*|e|) - 1)^gamma
+  6. beta_nll           : Beta-weighted Heteroscedastic Gaussian NLL predicting [mu, log_var]
 """
 
 from __future__ import annotations
@@ -111,12 +113,87 @@ class FocalCoralLoss(nn.Module):
         focal = ((1.0 - pt) ** self.gamma) * bce
         return focal.sum(dim=1).mean()
 
+class FocalSmoothL1Loss(nn.Module):
+    """Focal-R loss with Smooth L1 base on Z-score normalized age.
+
+    L = mean_batch( (2 * sigmoid(scale * |e|) - 1)^gamma * SmoothL1_beta(pred, target) )
+    """
+
+    def __init__(
+        self,
+        beta_years: float,
+        age_std: float,
+        gamma: float = 0.5,
+        scale: float = 1.0,
+    ) -> None:
+        super().__init__()
+        self.smooth_l1 = nn.SmoothL1Loss(beta=beta_years / age_std, reduction="none")
+        self.gamma = float(gamma)
+        self.scale = float(scale)
+
+    def forward(
+        self,
+        preds: torch.Tensor,
+        targets: torch.Tensor,
+        sample_weights: torch.Tensor | None = None,
+    ) -> torch.Tensor:
+        base_loss = self.smooth_l1(preds, targets)
+        # Detach residual magnitude so modulating weight doesn't distort gradient direction
+        abs_err = torch.abs(preds - targets).detach()
+        # Smoothly maps error 0 -> weight 0, large error -> weight 1
+        focal_weight = (2.0 * torch.sigmoid(self.scale * abs_err) - 1.0) ** self.gamma
+        return (focal_weight * base_loss).mean()
+
+
+class BetaHeteroscedasticNLL(nn.Module):
+    """Beta-weighted Heteroscedastic Gaussian NLL on Z-score normalized age.
+
+    Reference: Seitzer et al. (ICLR 2022), "On the Pitfalls of Heteroscedastic Uncertainty
+    Estimation with Probabilistic Neural Networks".
+    """
+
+    def __init__(
+        self,
+        beta: float = 0.5,
+        min_log_var: float = -4.0,
+        max_log_var: float = 4.0,
+    ) -> None:
+        super().__init__()
+        self.beta = float(beta)
+        self.min_log_var = float(min_log_var)
+        self.max_log_var = float(max_log_var)
+
+    def forward(
+        self,
+        preds: torch.Tensor,
+        targets: torch.Tensor,
+        sample_weights: torch.Tensor | None = None,
+    ) -> torch.Tensor:
+        # preds: (B, 2) -> [mu, log_var], targets: (B,) in Z-score space
+        # Compute in FP32 to prevent FP16/BF16 overflow in exp()
+        mu = preds[:, 0].float()
+        log_var = torch.clamp(preds[:, 1].float(), self.min_log_var, self.max_log_var)
+        targets_f = targets.float()
+
+        var = torch.exp(log_var)
+        nll = 0.5 * ((mu - targets_f) ** 2 / var + log_var)
+
+        # Beta-NLL weighting (beta=0.0 is standard NLL, beta=0.5 balances MAE + uncertainty)
+        if self.beta > 0.0:
+            nll = nll * (var.detach() ** self.beta)
+
+        return nll.mean()
+
 
 def build_loss(
     loss_fn: str,
     age_std: float,
     beta_years: float = 2.0,
     focal_gamma: float = 1.0,
+    focal_r_scale: float = 1.0,
+    nll_beta: float = 0.5,
+    min_log_var: float = -4.0,
+    max_log_var: float = 4.0,
 ) -> nn.Module:
     if loss_fn == "smooth_l1":
         return SmoothL1RegressionLoss(beta_years=beta_years, age_std=age_std)
@@ -126,4 +203,17 @@ def build_loss(
         return StandardCoralLoss()
     if loss_fn == "focal_coral":
         return FocalCoralLoss(gamma=focal_gamma)
+    if loss_fn == "focal_r":
+        return FocalSmoothL1Loss(
+            beta_years=beta_years,
+            age_std=age_std,
+            gamma=focal_gamma,
+            scale=focal_r_scale,
+        )
+    if loss_fn == "beta_nll":
+        return BetaHeteroscedasticNLL(
+            beta=nll_beta,
+            min_log_var=min_log_var,
+            max_log_var=max_log_var,
+        )
     raise ValueError(f"Unknown loss_fn: {loss_fn}")
